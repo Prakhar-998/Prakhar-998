@@ -3,9 +3,10 @@
 **I build the pipelines behind search growth:** SERP data pipelines, LLM automation with guardrails,
 MCP tools and content analytics that run unattended in production.
 
-SEO analyst on an edtech content team, working toward Growth, GTM, Data and AI engineering roles.
-Everything below runs (or ran) in production. The public repos are sanitised copies with a fictional
+Everything below was built for an edtech content team and runs (or ran) in production. The public repos are sanitised copies with a fictional
 brand and generated data.
+
+🌐 **[prakhar-jaiswal.netlify.app](https://prakhar-jaiswal.netlify.app)** · live demos: [AI Overview dashboard](https://prakhar-jaiswal.netlify.app/demo/ai-overview-citation-tracker/) · [GSC chat app](https://gsc-mcp-server-prakhar998.streamlit.app/)
 
 **Stack:** Python · pandas · Gemini / OpenRouter · MCP · Google Search Console & Sheets APIs ·
 SERP APIs · WordPress REST · n8n · GitHub Actions · Streamlit · Vercel · pytest
